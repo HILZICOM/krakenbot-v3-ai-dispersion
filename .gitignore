@@ -1,0 +1,44 @@
+# --- Secrets (NIEMALS committen) ---
+.env
+*.key
+*.pem
+*_secret*
+*secret*
+api_key*
+credentials*
+kraken*.json
+config.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Laufzeit-Daten / State (nicht versionieren) ---
+*.csv
+*.log
+*.lock
+heartbeat*
+last_report_ts
+bt_cache.json
+v3_panel.json
+equity_log.csv
+ftradelog.json
+stradelog.json
+fbook.json
+fees.json
+spcx*.json
+spcx*.log
+strategy_journal.md
+
+# --- OS / Editor ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
